@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — Lantern Knights of the Dusk Vale</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='4' width='18' height='24' rx='4' fill='%232b2118'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ffb52e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="lantern-dot"></span><div><h1>EMBERFALL TACTICS</h1><p>Lantern Knights of the Dusk Vale</p></div></div>
+    <div id="turn-strip" aria-label="Turn order"></div>
+    <div class="top-actions">
+      <button id="btn-sound" class="ghost-btn" title="Toggle sound (M)">♪ Sound</button>
+      <button id="btn-help" class="ghost-btn" title="How to play (H)">? Help</button>
+      <button id="btn-menu" class="ghost-btn" title="Mission select">Missions</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <section id="board-wrap">
+      <div id="mission-bar">
+        <div><strong id="mission-name">Mission</strong><span id="objective-text"></span></div>
+        <div id="phase-pill">PLAYER PHASE · TURN 1</div>
+      </div>
+      <div id="canvas-holder">
+        <canvas id="board" width="812" height="580"></canvas>
+        <div id="banner" class="hidden"></div>
+        <div id="tooltip" class="hidden"></div>
+        <div id="overlay"></div>
+      </div>
+      <div id="log-bar"><span class="log-label">BATTLE LOG</span><div id="log"></div></div>
+    </section>
+
+    <aside id="sidebar">
+      <div id="unit-panel"></div>
+      <div id="forecast-panel"></div>
+      <div id="action-panel"></div>
+      <div id="terrain-panel"></div>
+      <button id="btn-end-turn">End Turn&nbsp; ⏎</button>
+      <p class="keys-hint">Click unit → blue tiles move · hover foe = forecast<br>Keys: <b>Tab</b> next unit · <b>W</b> wait · <b>Esc</b> cancel · <b>Enter</b> end turn</p>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
